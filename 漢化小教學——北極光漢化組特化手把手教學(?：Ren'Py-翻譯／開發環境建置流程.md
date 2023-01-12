@@ -132,4 +132,4 @@
 > ![沒意外的話圖片](https://user-images.githubusercontent.com/65488654/212026289-0002d040-37e1-4170-9018-8fafb99cdf27.png)
 > * 這之後都是**翻譯**跟**潤稿**的工作了
 > * 只要關注在game/tl/Tchinese(或者簡體game/tl/Schinese)裡的各個翻譯檔就可以了
-> * 這邊先這樣，其他放在[另外一區說明](https://github.com/Rowolphy/ABLocalization/wiki/漢化小教學——北極光漢化組特化手把手教學\(%3F：翻譯潤稿篇)
+> * 這邊先這樣，其他放在[另外一區說明](https://github.com/Rowolphy/ABLocalization/wiki/漢化小教學——北極光漢化組特化手把手教學\(%3F：翻譯潤稿)
