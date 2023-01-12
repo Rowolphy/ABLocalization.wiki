@@ -69,6 +69,7 @@
 >                        textbutton "English" action Language(None)
 >                        textbutton "{font=font/SourceHanSansSC-Normal.otf}简体中文{font}" action Language("Schinese")
 >                        textbutton "{font=font/SourceHanSansTC-Normal.otf}繁體中文{font}" action Language("Tchinese")
+>
 >                if renpy.variant("small"):
 >
 >                    vbox:
