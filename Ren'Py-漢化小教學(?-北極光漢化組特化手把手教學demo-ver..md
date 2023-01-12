@@ -1,3 +1,6 @@
+# 先謝謝前輩的指引
+> * https://www.bilibili.com/read/cv15067852
+> * https://home.gamer.com.tw/creationDetail.php?sn=3924592
 ## 1. 準備必要的檔案
 > * [Ren'Py SDK](https://www.renpy.org/latest.html)
 > * [漢化資源檔-北極光漢化組的Github下載](https://github.com/portalers/ABLocalization/archive/refs/heads/main.zip)
