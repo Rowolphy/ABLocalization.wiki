@@ -5,7 +5,7 @@
 > * 對故事背景，人物性格設定的認識，以TSR為例(謝謝 [icebear San](https://space.bilibili.com/112873242))：https://www.bilibili.com/read/readlist/rl195539?spm_id_from=333.999.0.0
 > * 漢化組大家的翻譯風格與看重潤稿的點，可以從漢化組的[Github commits](https://github.com/portalers/ABLocalization/commits/main)的隨版本推進熟悉一下
 > * 也可以在群裡詢問或討論，但先假設大家都很忙自己先做功課會比較好(?
-> * 綜合以上資訊，主要是想做出比較正確的翻譯，機翻或太像機翻的很微妙句子就可以避免或潤掉，還有跟大家合作風格會和諧一點，不會一下病嬌一會女王(如果作者真的那樣寫就算了XD?
+> * 綜合以上資訊，主要是想做出比較正確的翻譯，機翻或太像機翻的很微妙句子就可以避免或潤掉，還有跟大家合作風格會和諧一點，角色不會一下病嬌一會女王(如果作者真的那樣寫就算了XD?
 > * 雖然沒明講，漢化組的組風偏向自主自願，重視個體意志。我一開始進來時誤會這邊像地獄廚房的流水線XXD，把新版漢化當成食材，然後大家分工很專業的產出；但實際上這邊像客廳，新版漢化像零食櫃各式洋芋片糖果，有人想吃才去拿來吃，經常大家都是閒聊放鬆，配著吃這樣，有幾種零食就會長久沒人想吃是很正常的XXD，就也不用太緊張，就自己舒服找個位子就好了 ʕง•ᴥ•ʔง ʕ•ᴥ•ʔ ʕ ᵔᴥᵔ ʔ
 ## 2. 翻譯檔的結構格式
 > * 目前就兩種形式
@@ -67,4 +67,15 @@
 > ```
 > * 這樣基本原理就全部結束了！然後接下來就是怎麼把大家之前翻譯好，舊版可用資料轉到新版上了
 ## 3. 翻譯小工具
-> * 
+> * 建議大家先建立3個資料夾：resource, destination, result(取名自己認得出來就可以了，反正現在建議要三個資料夾就對了)
+> * 然後把漢化組資料夾The_Smoke_Room/Tchinese，除了這四個檔：common.rpy, define.rpy, options.rpy, screens.rpy以外的都放進剛剛建立的resource資料夾
+> ![resource資料夾圖片](https://user-images.githubusercontent.com/65488654/212117571-8866c488-ad6b-4e30-8700-3f352f5c194a.png)
+> * 把game/tl/Tchinese裡對應漢化組檔名，且結尾是.rpy的檔**複製**到剛剛建立的destination資料夾
+> ![destination資料夾圖片](https://user-images.githubusercontent.com/65488654/212116669-b6ddbe46-dae7-4e0b-85ee-63dd6016c3c0.png)
+> * 翻譯小工具在漢化組資料夾/TranslationKit/GUI裡面，看是要繁體是TC，簡體是SC，然後看自己系統選程式
+> * MacOS不想處理未知開發者問體的可以開withCommandLine裡的翻譯小工具，會跳出終端機，但不用緊張
+> * 怕有毒或惡意程式的，可以直接用python，pip裝完requirements.txt跑/TranslationKit/TransGUI-XD-TC.py(TransGUI-XD-SC.py)，原始碼都在上面了
+
+
+
+<img width="1344" alt="Screenshot 2023-01-12 at 11 50 05 PM" src="https://user-images.githubusercontent.com/65488654/212117571-8866c488-ad6b-4e30-8700-3f352f5c194a.png">
