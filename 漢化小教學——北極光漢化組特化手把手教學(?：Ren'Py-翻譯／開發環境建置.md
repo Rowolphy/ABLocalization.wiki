@@ -4,6 +4,11 @@
 
 > > **以下這些其實可能都沒必要**
 > > **可以直接請建立好翻譯/開發環境的人打包整個Ren'Py SDK的資料夾給你**
+> > 
+> > **特別注意，路徑和檔案最好不要包含空格**
+> > **比如 'C:/Program Files/renpy-8.0.3-sdk/'或'我的專案 菸室'**
+> >
+> > **最好換個路徑或把空格換底線或橫槓：'C:/renpy-8.0.3-sdk/'或'我的專案_(-)菸室'** 
 
 ## 1. 準備必要的檔案
 > * [Ren'Py SDK](https://www.renpy.org/latest.html)
@@ -21,7 +26,7 @@
 > * **然後這邊如果game裡面看到是RPA檔，就需要解包(UNRPA)才能用**
 > ![MacOS如下圖圖片1](https://user-images.githubusercontent.com/65488654/211982574-ad0e4f6d-1a4e-426a-8597-209a40cfd58e.png)
 > ![MacOS如下圖圖片2](https://user-images.githubusercontent.com/65488654/211982610-9f893c7b-ebd8-4267-ad4b-dfd38ec8db08.png)
-> * 遊戲原檔裡的'game'資料夾 -> Ren'Py SDK創建一個資料夾(我叫TSR23)，然後把game資料夾放進去
+> * 遊戲原檔裡的'game'資料夾 -> Ren'Py SDK創建一個資料夾(我設定叫TSR23)，然後把game資料夾放進去
 > ![然後把game放進去圖片](https://user-images.githubusercontent.com/65488654/211982978-859270cf-a257-480b-b5e7-15018f8e94d6.png)
 > * 此時打開Ren'Py SDK應該就會看到TSR23的專案出現了(沒有的話請重新整理一下)
 > ![專案出現了圖片](https://user-images.githubusercontent.com/65488654/211983806-9f54eebb-76c1-4ec6-9cc1-4e1c260d6c29.png)
