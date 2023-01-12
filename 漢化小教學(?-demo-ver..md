@@ -16,4 +16,4 @@
 > * 遊戲原檔裡的'game'資料夾 -> Ren'Py SDK創建一個資料夾(我叫TSR23)，然後把game放進去
 > ![然後把game放進去圖片](https://user-images.githubusercontent.com/65488654/211982978-859270cf-a257-480b-b5e7-15018f8e94d6.png)
 > * 此時打開Ren'Py SDK應該就會看到TSR23的專案出現了(沒有的話請重新整理一下)
-
+> ![專案出現了圖片](https://user-images.githubusercontent.com/65488654/211983806-9f54eebb-76c1-4ec6-9cc1-4e1c260d6c29.png)
