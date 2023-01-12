@@ -20,5 +20,7 @@
 > ![專案出現了圖片](https://user-images.githubusercontent.com/65488654/211983806-9f54eebb-76c1-4ec6-9cc1-4e1c260d6c29.png)
 > * 選取該專案之後右下有個產生翻譯檔，點進去
 > ![有個產生翻譯檔圖片](https://user-images.githubusercontent.com/65488654/211985267-543909a6-6aba-42b4-af8a-9666a7ecae88.png)
+> * 產生翻譯檔設定跟生成：
+
 
 
