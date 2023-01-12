@@ -115,7 +115,7 @@
 > * 只要看old旁邊的字都有對上新版的(game/tl/Tchinese)就可以直接取代掉，沒的話要留下來之後再翻譯
 > ![只要看old都有對上圖片](https://user-images.githubusercontent.com/65488654/212014251-ec0bce33-33b2-4b1f-bb08-6abefb1fce4c.png)
 > ![可以直接取代掉圖片](https://user-images.githubusercontent.com/65488654/212012894-0ce374a7-ca49-486d-ab84-6aae7ec7e79e.png)
-> * game/tl裡的None資料夾，可以新增一個define.rpy，裡面定義初始語言(可以不做，初始語言就是None：代表原文)
+> * game/tl裡的None資料夾，可以新增一個define.rpy，裡面定義初始語言(可以不做，少這個檔不會怎樣，初始語言就是None：代表原文)
 > ```python
 > init python:
 >   config.default_language = "Tchinese"
@@ -125,4 +125,6 @@
 > ![回到Ren'Py圖片](https://user-images.githubusercontent.com/65488654/212017701-ad43c827-86de-420f-aa57-7167ad43e18c.png)
 > * 沒意外的話這樣翻譯/開發環境就設定好了，點選啟動專案就可以進到遊戲裡面了
 > ![沒意外的話圖片](https://user-images.githubusercontent.com/65488654/212026289-0002d040-37e1-4170-9018-8fafb99cdf27.png)
-
+> * 這之後都是**翻譯**跟**潤稿**的工作了
+> * 只要關注在game/tl/Tchinese(或者簡體game/tl/Schinese)裡的各個翻譯檔就可以了
+> * 這邊先這樣，其他放在另外一區說明
