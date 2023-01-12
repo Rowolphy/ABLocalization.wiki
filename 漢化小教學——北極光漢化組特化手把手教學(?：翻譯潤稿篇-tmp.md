@@ -70,12 +70,12 @@
 > * 建議大家先建立3個資料夾：resource, destination, result(取名自己認得出來就可以了，反正現在建議要三個資料夾就對了)
 > * 然後把漢化組資料夾The_Smoke_Room/Tchinese，除了這四個檔：common.rpy, define.rpy, options.rpy, screens.rpy以外的都放進剛剛建立的resource資料夾
 > ![resource資料夾圖片](https://user-images.githubusercontent.com/65488654/212117571-8866c488-ad6b-4e30-8700-3f352f5c194a.png)
+> * 因為這次翻譯小工具我還來不及跟漢化組的大家講，所以舊翻資料裡有新版未翻譯的資料，請先刪掉(之後有溝通過應該就沒有這步驟了)
+> ![我還來不及跟漢化組的大家講圖片](https://user-images.githubusercontent.com/65488654/212123748-c4309f65-8745-404c-afc7-4618abec47b2.png)
 > * 把game/tl/Tchinese裡對應漢化組檔名，且結尾是.rpy的檔**複製**到剛剛建立的destination資料夾
 > ![destination資料夾圖片](https://user-images.githubusercontent.com/65488654/212116669-b6ddbe46-dae7-4e0b-85ee-63dd6016c3c0.png)
 > * 翻譯小工具在漢化組資料夾/TranslationKit/GUI裡面，看是要繁體是TC，簡體是SC，然後看自己系統選程式
 > * MacOS不想處理未知開發者問體的可以開withCommandLine裡的翻譯小工具，會跳出終端機，但不用緊張
 > * 怕有毒或惡意程式的，可以直接用python，pip裝完requirements.txt跑/TranslationKit/TransGUI-XD-TC.py(TransGUI-XD-SC.py)，原始碼都在上面了
-
-
-
-<img width="1344" alt="Screenshot 2023-01-12 at 11 50 05 PM" src="https://user-images.githubusercontent.com/65488654/212117571-8866c488-ad6b-4e30-8700-3f352f5c194a.png">
+> * 開啟翻譯小工具之後如下圖操作：
+> ![開啟翻譯小工具之後圖片](https://user-images.githubusercontent.com/65488654/212124118-7289a4c9-0bbb-4be7-8bb5-fb8258cf0947.png)
