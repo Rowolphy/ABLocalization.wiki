@@ -50,5 +50,5 @@
 > * 回到Ren'Py SDK介面，點選專案，保險起見，請先點在Actions下的刪除持久性資料，之後Shift+R重新載入一次
 > ![回到Ren'Py圖片](https://user-images.githubusercontent.com/65488654/212017701-ad43c827-86de-420f-aa57-7167ad43e18c.png)
 > * 沒意外的話這樣翻譯/開發環境就設定好了，點選啟動專案就可以進到遊戲裡面了
-> ![沒意外的話圖片](https://user-images.githubusercontent.com/65488654/212018319-39dfd903-eabe-4d46-b2c9-f6188b4a8c27.png)
+> ![沒意外的話圖片](https://user-images.githubusercontent.com/65488654/212026289-0002d040-37e1-4170-9018-8fafb99cdf27.png)
 
