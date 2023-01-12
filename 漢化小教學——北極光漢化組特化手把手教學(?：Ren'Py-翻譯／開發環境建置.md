@@ -2,8 +2,8 @@
 > * https://www.bilibili.com/read/cv15067852
 > * https://home.gamer.com.tw/creationDetail.php?sn=3924592
 
-> > **以下這些其實可能都沒必要**
-> > **可以直接請建立好翻譯/開發環境的人打包整個Ren'Py SDK的資料夾給你**
+> > **以下這些流程可能沒必要做**
+> > **可以直接請已經建立好翻譯/開發環境的人打包整個Ren'Py SDK的資料夾給你**
 > > 
 > > **特別注意，路徑和檔案最好不要包含空格**
 > > **比如 'C:/Program Files/renpy-8.0.3-sdk/'或'我的專案 菸室'**
