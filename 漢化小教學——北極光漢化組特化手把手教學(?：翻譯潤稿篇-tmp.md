@@ -79,3 +79,7 @@
 > * 怕有毒或惡意程式的，可以直接用python，pip裝完requirements.txt跑/TranslationKit/TransGUI-XD-TC.py(TransGUI-XD-SC.py)，原始碼都在上面了
 > * 開啟翻譯小工具之後如下圖操作：
 > ![開啟翻譯小工具之後圖片](https://user-images.githubusercontent.com/65488654/212124118-7289a4c9-0bbb-4be7-8bb5-fb8258cf0947.png)
+> * 點生成製作開始按鈕，結果會在result資料夾裡面
+> * 只用文字說明會變很複雜，請看圖吧(好像也好不到哪裡去XXD)
+> ![好像也好不到哪裡去圖片](https://user-images.githubusercontent.com/65488654/212132036-cf6935da-bace-42f8-93a0-59dba5707e65.png)
+
