@@ -25,7 +25,10 @@
 > ![有個產生翻譯檔圖片](https://user-images.githubusercontent.com/65488654/211985267-543909a6-6aba-42b4-af8a-9666a7ecae88.png)
 > * 產生翻譯檔設定跟生成：
 > ![產生翻譯檔設定跟生成圖片](https://user-images.githubusercontent.com/65488654/211987303-1578c3bb-c963-493b-b8e8-bf8ee7e20974.png)
-
-
+## 4. 漢化組內容移入與修改專案
+> * 字體在漢化組資料夾 TranslationKit/Materials/font裡面，複製移動到專案 game/font
+> ![字體在漢化組資料夾圖片](https://user-images.githubusercontent.com/65488654/211992965-6da706d2-cab2-4c28-acbe-76e40efcde2c.png)
+> * screen.rpy(沒有的話請找專案檔裡有使用prefereces()的檔)
+> * tl資料夾裡的define.rpy
 
 
