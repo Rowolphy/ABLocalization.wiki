@@ -11,7 +11,7 @@
 > ![安裝與解壓縮好檔案圖片](https://user-images.githubusercontent.com/65488654/211979142-68df1fe3-717c-4722-9634-b6653a00827f.png)
 ## 3. 檔案複製移動與產生翻譯檔
 > * PC打開遊戲資料夾找一下應該就會看到了，MacOS比較麻煩，參照圖例方式與路徑：
-> > 然後這邊如果game裡面看到是RPA，就需要解包才能用
+> * **然後這邊如果game裡面看到是RPA，就需要解包才能用**
 > ![MacOS如下圖圖片1](https://user-images.githubusercontent.com/65488654/211982574-ad0e4f6d-1a4e-426a-8597-209a40cfd58e.png)
 > ![MacOS如下圖圖片2](https://user-images.githubusercontent.com/65488654/211982610-9f893c7b-ebd8-4267-ad4b-dfd38ec8db08.png)
 > * 遊戲原檔裡的'game'資料夾 -> Ren'Py SDK創建一個資料夾(我叫TSR23)，然後把game資料夾放進去
