@@ -2,8 +2,8 @@
 > * https://www.bilibili.com/read/cv15067852
 > * https://home.gamer.com.tw/creationDetail.php?sn=3924592
 
-## **以下這些其實可能都沒必要**
-## **可以直接請建立好翻譯/開發環境的打包Ren'Py SDK的資料夾給你**
+> ### **以下這些其實可能都沒必要**
+> ### **可以直接請建立好翻譯/開發環境的人打包整個Ren'Py SDK的資料夾給你**
 
 ## 1. 準備必要的檔案
 > * [Ren'Py SDK](https://www.renpy.org/latest.html)
