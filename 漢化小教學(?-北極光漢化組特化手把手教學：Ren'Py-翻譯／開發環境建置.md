@@ -36,8 +36,77 @@
 > * 在漢化組資料夾打開 The_Smoke_Room/None/screens.rpy ，然後打開 game/screens.rpy
 > * 在game/screens.rpy搜尋'screen preferences():'
 > ![在game/screens.rpy搜尋圖片](https://user-images.githubusercontent.com/65488654/211999996-f65eea92-aaef-4b55-8d57-f6812dbb4923.png)
-> * 把相對應的區塊取代修改掉，假設報錯或介面炸了沒了，有可能是新版跟舊版有介面差異，或者改錯了
-> * 建議有程式基礎再處理，不然在群裡求救可能比較好(?
+> * 把相對應的區塊取代修改掉，主要是在設定中加上可以選語言的選項
+> ```python
+> screen preferences():
+>
+>    tag menu
+>
+>    if renpy.mobile:
+>        $ cols = 2
+>    else:
+>        $ cols = 4
+>
+>    use game_menu(_("Preferences"), scroll="viewport"):
+>
+>        vbox:
+>
+>            hbox:
+>                box_wrap True
+>
+>                if renpy.variant("pc"):
+>
+>                    vbox:
+>                        style_prefix "radio"
+>                        label _("Display")
+>                        textbutton _("Window") action Preference("display", "window")
+>                        textbutton _("Fullscreen") action Preference("display", "fullscreen")
+>
+>                if renpy.variant("pc"):
+>                    vbox:
+>                        style_prefix "radio"
+>                        label _("Language")
+>                        textbutton "English" action Language(None)
+>                        textbutton "{font=font/SourceHanSansSC-Normal.otf}简体中文{font}" action Language("Schinese")
+>                        textbutton "{font=font/SourceHanSansTC-Normal.otf}繁體中文{font}" action Language("Tchinese")
+>                if renpy.variant("small"):
+>
+>                    vbox:
+>                        style_prefix "radio"
+>                        label _("Language")
+>                        textbutton "English" action Language(None)
+>                        textbutton "{font=font/SourceHanSansSC-Normal.otf}简体中文{font}" action Language("Schinese")
+>                        textbutton "{font=font/SourceHanSansTC-Normal.otf}繁體中文{font}" action Language("Tchinese")
+>
+>                if renpy.variant("medium"):
+>
+>                    vbox:
+>                        style_prefix "radio"
+>                        label _("Language")
+>                        textbutton "English" action Language(None)
+>                        textbutton "{font=font/SourceHanSansSC-Normal.otf}简体中文{font}" action Language("Schinese")
+>                        textbutton "{font=font/SourceHanSansTC-Normal.otf}繁體中文{font}" action Language("Tchinese")
+>
+>                vbox:
+>                    style_prefix "radio"
+>                    label _("Rollback Side")
+>                    textbutton _("Disable") action Preference("rollback side", "disable")
+>                    textbutton _("Left") action Preference("rollback side", "left")
+>                    textbutton _("Right") action Preference("rollback side", "right")
+>
+>                vbox:
+>                    style_prefix "check"
+>                    label _("Skip")
+>                    textbutton _("Unseen Text") action Preference("skip", "toggle")
+>                    textbutton _("After Choices") action Preference("after choices", "toggle")
+>                    textbutton _("Transitions") action InvertSelected(Preference("transitions", "toggle"))
+>
+>                ## Additional vboxes of type "radio_pref" or "check_pref" can be
+>                ## added here, to add additional creator-defined preferences.
+>
+>            null height (4 * gui.pref_spacing)
+> ```
+> * 假設報錯或介面炸了沒了，有可能是新版跟舊版有介面差異，或者改錯了，建議有程式基礎再處理，不然在群裡求救可能比較好(?
 > ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212000009-c97ea3f7-4528-4b89-b837-a67587a238ad.png)
 > * game/tl裡有剛剛生成翻譯檔資料夾(這邊以Tchinese為例)
 > * 先'只'貼上The_Smoke_Room/Tchinese資料夾裡的define.rpy
@@ -45,7 +114,11 @@
 > * 只要看old旁邊的字都有對上新版的(game/tl/Tchinese)就可以直接取代掉，沒的話要留下來之後再翻譯
 > ![只要看old都有對上圖片](https://user-images.githubusercontent.com/65488654/212014251-ec0bce33-33b2-4b1f-bb08-6abefb1fce4c.png)
 > ![可以直接取代掉圖片](https://user-images.githubusercontent.com/65488654/212012894-0ce374a7-ca49-486d-ab84-6aae7ec7e79e.png)
-> * game/tl裡的None資料夾，可以新增一個define.rpy，裡面定義初始語言(可以不做)
+> * game/tl裡的None資料夾，可以新增一個define.rpy，裡面定義初始語言(可以不做，初始語言就是None：代表原文)
+> ```python
+> init python:
+>   config.default_language = "Tchinese"
+> ```
 > ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212002976-c5de6884-60ab-48d7-8f96-73557650bcc8.png)
 > * 回到Ren'Py SDK介面，點選專案，保險起見，請先點在Actions下的刪除持久性資料，之後Shift+R重新載入一次
 > ![回到Ren'Py圖片](https://user-images.githubusercontent.com/65488654/212017701-ad43c827-86de-420f-aa57-7167ad43e18c.png)
