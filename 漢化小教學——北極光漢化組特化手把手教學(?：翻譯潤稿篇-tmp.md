@@ -33,7 +33,7 @@
 > ```
 > * 在文字編輯器裡會像這樣：
 > ![在文字編輯器裡圖片](https://user-images.githubusercontent.com/65488654/212102018-580fa676-1ed1-4810-8afd-97813a79b37e.png)
-> * 儲存之後重新啟動專案，你就會看你翻譯漢化完成了一句：
+> * 儲存之後，關閉再重新啟動專案，你就會看你翻譯漢化完成了一句：
 > ![翻譯漢化完成了一句圖片](https://user-images.githubusercontent.com/65488654/212102743-afba929a-186a-46c8-9dcd-73f6aa24934e.png)
 > * 第二種(區塊)：translate + 翻譯檔名稱(Tchinese) + strings:
 > * 裡面都是 old<->new 一對的形式，通常是遊戲中的選項按鈕，且通常在翻譯檔的最下方區域：
