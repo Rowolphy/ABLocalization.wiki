@@ -6,7 +6,7 @@
 > * (不一定會用到)UNRPA -> [線上解包](https://gameresourcesviewer.ru) or [會或想學python](https://zhuanlan.zhihu.com/p/378644389)
 > * 圖例：
 > ![準備必要的檔案圖片](https://user-images.githubusercontent.com/65488654/211978657-6da057ca-3e0e-46be-ae48-a4784b38290e.png)
-## ２. 安裝與解壓縮好檔案
+## 2. 安裝與解壓縮好檔案
 > * 圖例：
 > ![安裝與解壓縮好檔案圖片](https://user-images.githubusercontent.com/65488654/211979142-68df1fe3-717c-4722-9634-b6653a00827f.png)
 ## 3. 檔案複製移動與產生翻譯檔
