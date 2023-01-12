@@ -43,4 +43,8 @@
 > ![可以直接取代掉圖片](https://user-images.githubusercontent.com/65488654/212012894-0ce374a7-ca49-486d-ab84-6aae7ec7e79e.png)
 > * game/tl裡的None資料夾，可以新增一個define.rpy，裡面定義初始語言(可以不做)
 > ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212002976-c5de6884-60ab-48d7-8f96-73557650bcc8.png)
+> * 回到Ren'Py SDK介面，點選專案，保險起見，請先點在Actions下的刪除持久性資料，之後Shift+R重新載入一次
+> ![回到Ren'Py圖片](https://user-images.githubusercontent.com/65488654/212017701-ad43c827-86de-420f-aa57-7167ad43e18c.png)
+> * 沒意外的話這樣翻譯/開發環境就設定好了，點選啟動專案就可以進到遊戲裡面了
+> ![沒意外的話圖片](https://user-images.githubusercontent.com/65488654/212018319-39dfd903-eabe-4d46-b2c9-f6188b4a8c27.png)
 
