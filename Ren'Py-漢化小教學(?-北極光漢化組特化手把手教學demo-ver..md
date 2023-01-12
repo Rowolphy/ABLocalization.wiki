@@ -35,6 +35,12 @@
 > * 把相對應的區塊取代修改掉，假設報錯或介面炸了沒了，有可能是新版跟舊版有介面差異，或者改錯了
 > * 建議有程式基礎再處理，不然在群裡求救可能比較好(?
 > ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212000009-c97ea3f7-4528-4b89-b837-a67587a238ad.png)
+> * game/tl裡有剛剛生成翻譯檔資料夾(這邊以Tchinese為例)
+> * 先'只'貼上The_Smoke_Room/Tchinese資料夾裡的define.rpy
+> * 接著比較The_Smoke_Room/Tchinese跟game/tl/Tchinese裡這三個檔：common.rpy, options.rpy, screens.rpy
+> * 只要看old旁邊的字都有對上新版的(game/tl/Tchinese)就可以直接取代掉，沒的話要留下來之後再翻譯
+> ![只要看old都有對上圖片](https://user-images.githubusercontent.com/65488654/212014251-ec0bce33-33b2-4b1f-bb08-6abefb1fce4c.png)
+> ![可以直接取代掉圖片](https://user-images.githubusercontent.com/65488654/212012894-0ce374a7-ca49-486d-ab84-6aae7ec7e79e.png)
 > * game/tl裡的None資料夾，可以新增一個define.rpy，裡面定義初始語言(可以不做)
 > ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212002976-c5de6884-60ab-48d7-8f96-73557650bcc8.png)
 
