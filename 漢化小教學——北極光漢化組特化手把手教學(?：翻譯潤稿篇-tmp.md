@@ -82,5 +82,5 @@
 > * 點生成製作開始按鈕，結果會在result資料夾裡面，還會生成一個diff資料夾，裡面有新舊兩檔差異，假設沒有差異(空的)就是都填上了，不用在修改補翻譯
 > * 只用文字說明會變很複雜，請看圖吧(好像也好不到哪裡去XXD)
 > ![好像也好不到哪裡去圖片](https://user-images.githubusercontent.com/65488654/212132036-cf6935da-bace-42f8-93a0-59dba5707e65.png)
-> * 簡單來講，你只需要在result裡面搜尋'@@@'然後翻譯都完成，再把result裡的檔案複製取代掉game/tl/Tchinese裡的檔案就沒問題了
+> * 簡單來講，你只需要在result裡面搜尋'@@@'然後翻譯都完成，之後人工看一次最下面第二種(區塊)的地方填完，再把result裡的檔案複製取代掉game/tl/Tchinese裡的檔案就沒問題了
 > ![簡單來講圖片](https://user-images.githubusercontent.com/65488654/212136361-02dcee53-d315-4adc-a4c2-3b50272af2d7.png)
