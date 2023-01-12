@@ -25,10 +25,16 @@
 > ![有個產生翻譯檔圖片](https://user-images.githubusercontent.com/65488654/211985267-543909a6-6aba-42b4-af8a-9666a7ecae88.png)
 > * 產生翻譯檔設定跟生成：
 > ![產生翻譯檔設定跟生成圖片](https://user-images.githubusercontent.com/65488654/211987303-1578c3bb-c963-493b-b8e8-bf8ee7e20974.png)
-## 4. 漢化組內容移入與修改專案
+## 4. 漢化組內容移入與修改專案(建議多求救)
 > * 字體在漢化組資料夾 TranslationKit/Materials/font裡面，複製移動到專案 game/font
 > ![字體在漢化組資料夾圖片](https://user-images.githubusercontent.com/65488654/211992965-6da706d2-cab2-4c28-acbe-76e40efcde2c.png)
-> * screen.rpy(沒有的話請找專案檔裡有使用prefereces()的檔)
-> * tl資料夾裡的define.rpy
-
+> * screens.rpy(沒有的話請找專案檔裡有定義screen preferences():的檔)
+> * 在漢化組資料夾打開 The_Smoke_Room/None/screens.rpy ，然後打開 game/screens.rpy
+> * 在game/screens.rpy搜尋'screen preferences():'
+> ![在game/screens.rpy搜尋圖片](https://user-images.githubusercontent.com/65488654/211999996-f65eea92-aaef-4b55-8d57-f6812dbb4923.png)
+> * 把相對應的區塊取代修改掉，假設報錯或介面炸了沒了，有可能是新版跟舊版有介面差異，或者改錯了
+> * 建議有程式基礎再處理，不然在群裡求救可能比較好(?
+> ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212000009-c97ea3f7-4528-4b89-b837-a67587a238ad.png)
+> * game/tl裡的None資料夾，可以新增一個define.rpy，裡面定義初始語言(可以不做)
+> ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212002976-c5de6884-60ab-48d7-8f96-73557650bcc8.png)
 
