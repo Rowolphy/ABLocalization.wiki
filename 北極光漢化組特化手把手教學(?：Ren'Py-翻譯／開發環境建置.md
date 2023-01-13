@@ -5,7 +5,7 @@
 > > **以下這些流程可能沒必要做**
 > > **可以直接請已經建立好翻譯/開發環境的人打包整個Ren'Py SDK的資料夾給你**
 > > 
-> > **只希望做翻譯跟潤稿的人能學會[＠簡單來講](https://github.com/Rowolphy/ABLocalization/wiki/漢化小教學——北極光漢化組特化手把手教學\(%3F：翻譯潤稿#簡單來講)裡的東西就夠用了**
+> > **只希望做翻譯跟潤稿的人能學會[＠簡單來講](https://github.com/Rowolphy/ABLocalization/wiki/北極光漢化組特化手把手教學\(%3F：翻譯潤稿#簡單來講)裡的東西就夠用了**
 > >
 > > **特別注意，路徑和檔案最好不要包含空格**
 > > **譬如 'C:/Program Files/renpy-8.0.3-sdk/'或'我的專案 菸室'**
@@ -113,6 +113,35 @@
 >                ## added here, to add additional creator-defined preferences.
 >
 >            null height (4 * gui.pref_spacing)
+> ```
+> * **可以關注在這一塊程式碼就好了：(注意縮排！！！)**
+> ```python
+>                if renpy.variant("pc"):
+>                    vbox:
+>                        style_prefix "radio"
+>                        label _("Language")
+>                        textbutton "English" action Language(None)
+>                        textbutton "{font=font/SourceHanSansSC-Normal.otf}简体中文{font}" action Language("Schinese")
+>                        textbutton "{font=font/SourceHanSansTC-Normal.otf}繁體中文{font}" action Language("Tchinese")
+>
+>                if renpy.variant("small"):
+>
+>                    vbox:
+>                        style_prefix "radio"
+>                        label _("Language")
+>                        textbutton "English" action Language(None)
+>                        textbutton "{font=font/SourceHanSansSC-Normal.otf}简体中文{font}" action Language("Schinese")
+>                        textbutton "{font=font/SourceHanSansTC-Normal.otf}繁體中文{font}" action Language("Tchinese")
+>
+>                if renpy.variant("medium"):
+>
+>                    vbox:
+>                        style_prefix "radio"
+>                        label _("Language")
+>                        textbutton "English" action Language(None)
+>                        textbutton "{font=font/SourceHanSansSC-Normal.otf}简体中文{font}" action Language("Schinese")
+>                        textbutton "{font=font/SourceHanSansTC-Normal.otf}繁體中文{font}" action Language("Tchinese")
+>
 > ```
 > * 假設報錯或介面炸了沒了，有可能是新版跟舊版有介面差異，或者改錯了，建議有程式基礎再處理，不然在群裡求救可能比較好(?
 > ![區塊取代修改掉圖片](https://user-images.githubusercontent.com/65488654/212000009-c97ea3f7-4528-4b89-b837-a67587a238ad.png)
